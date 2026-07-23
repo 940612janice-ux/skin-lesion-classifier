@@ -1,0 +1,6 @@
+google_cloud_deploy/test_images_full.zip
+google_cloud_deploy/__pycache__/
+google_cloud_deploy/.dockerignore
+google_cloud_deploy/.gitignore
+flask_err.txt
+flask_log.txt
